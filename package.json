@@ -22,6 +22,13 @@
     "demo:seed": "node --env-file=apps/api/.env scripts/demo-seed.mjs",
     "demo:reset": "node --env-file=apps/api/.env scripts/demo-reset.mjs",
     "demo:auth:provision": "node --env-file=apps/api/.env scripts/demo-auth-provision.mjs",
-    "demo:auth:cleanup": "node --env-file=apps/api/.env scripts/demo-auth-cleanup.mjs"
+    "demo:auth:cleanup": "node --env-file=apps/api/.env scripts/demo-auth-cleanup.mjs",
+    "local:supabase": "npx --yes supabase@3.7.0",
+    "local:start": "npm run --silent local:supabase -- start",
+    "local:status": "npm run --silent local:supabase -- status",
+    "local:stop": "npm run --silent local:supabase -- stop",
+    "local:configure": "node scripts/configure-local.mjs",
+    "local:storage": "npm run --silent local:supabase -- seed buckets",
+    "test:local-config": "node --test scripts/configure-local.test.mjs"
   }
 }

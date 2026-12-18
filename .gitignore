@@ -35,6 +35,7 @@ yarn-error.log*
 apps/*/.env
 apps/*/.env.local
 apps/*/.env.*.local
+apps/*/.env.*
 
 # Commit safe environment templates
 !apps/api/.env.example
@@ -77,3 +78,9 @@ next-env.d.ts
 
 # Local ProjectFlow file storage fallback
 .projectflow/
+
+# Local Supabase CLI state and secrets
+supabase/.temp/
+supabase/.branches/
+supabase/.env*
+supabase/signing_keys.json
